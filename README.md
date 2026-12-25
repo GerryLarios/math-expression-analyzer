@@ -6,6 +6,18 @@ A basic calculator that analize a simple math expression and records the result.
 
 The calculator has been created with React JS to handle the events as the result and storage.
 
+## Running locally
+
+Requires Node.js 26 (see `.nvmrc`). The app is built with Vite.
+
+```
+nvm use
+npm install
+npm start      # dev server
+npm test       # tests
+npm run build  # production build in build/
+```
+
 ## Deploy
 
 GitHub provides us a free hosting to host our static web apps.
